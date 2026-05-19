@@ -45,3 +45,19 @@ A repository for code, data, and GIS maps. All contents relates to the acoustic 
 - **Input** for this code is the raw weather data from 2.1, the event data files from 2.4, and the RAMMS trajectories from 2.5.
 - **Output** for this code are plots for analysis.
           
+## (3) GIS
+The GIS folder contins all data generated for this project. Can download lidar and ortho image described in 1.3. Slope and roughness can be extracted from the lidar DEM.\
+BA_boulders: mapped boulders for RAMMS rock model using ortho image.\
+BA_sensors: location of all sensors used in this project.\
+Back_azimuth_range: bounds of the back azimuth range used in this project.\
+baz_markers: periodic markers of back azimuth for reference.\
+channelized: mapped areas that display primarily channelized topography.\
+cliffs: mapped areas that display primarily bedrock cliffs. These are often rockfall source areas.\
+exact_landslide_extent: bounds of the landslide investigated in this project.\
+mid-slope_shelves: also reffered to as gentle benches, areas identified with low slope.\
+rockfall_source_60_o20: polygons of areas with slope over 60 degrees, polygons were dissolved into eachother and any under 20m^2 were eliminated.\
+talus: mapped areas that are primarily talus deposits.\
+talus_ground: area denoted as coarse talus for use in RAMMS model.\
+veg_talus: area denoted as vegetated talus for use in RAMMS model.\
+water_ground: area denoted as water for use in RAMMS model.\
+
