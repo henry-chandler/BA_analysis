@@ -1,4 +1,0 @@
-C:\Users\henc\Documents\SEAK_Sensor_Project\RAMMS\BA_rockfall\rocks\P25_L1.08_WD.729_De2250(Equant_2.0).pts
-C:\Users\henc\Documents\SEAK_Sensor_Project\RAMMS\BA_rockfall\rocks\P50_L1.79_WD1.51_De2250(Equant_2.0).pts
-C:\Users\henc\Documents\SEAK_Sensor_Project\RAMMS\BA_rockfall\rocks\P75_L3.58_WD2.09_De2250(Real_Long).pts
-C:\Users\henc\Documents\SEAK_Sensor_Project\RAMMS\BA_rockfall\rocks\P90_L5.91_WD3.77_De2250(Long_2.0).pts
