@@ -16,12 +16,12 @@ A repository for code, data, and GIS maps. All contents relates to the acoustic 
 ## (2) Data processing directions
 (2.1) Download raw infrasound and seismic data (from location described in 1.1) using script "01_data_download". Download weather data (from location described in 1.2).
 
-(2.2) Process the infrasound data and identify events using script "02_array_processing".
-          - **Code description:** This code processes the infrasound data into discrete measurements using the lts_array package described in 1.4.
-              The processed data is then thresholded to identify events. All events have plots that can be output. 
-          - **Note:** This code can take a long time, we suggest only processing up to a year at a time.
-          - **Input** for this code is the raw infrasound data downloaded in 2.1.
-          - **Output** for this code is an array of events with useful characteristics.
+(2.2) Process the infrasound data and identify events using script "02_array_processing".\
+          - **Code description:** This code processes the infrasound data into discrete measurements using the lts_array package described in 1.4.\
+              The processed data is then thresholded to identify events. All events have plots that can be output.\
+          - **Note:** This code can take a long time, we suggest only processing up to a year at a time.\
+          - **Input** for this code is the raw infrasound data downloaded in 2.1.\
+          - **Output** for this code is an array of events with useful characteristics.\
 
 (2.3) Combine multiple event arrays and refine filtering using script "03_combine_and_filter".
           - **Code description:** If you processed your data in chunks in step 2.2, this code allows you to combine all outputs from the previous step into one file.
