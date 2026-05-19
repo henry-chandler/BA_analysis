@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rockfall version="2.0.10" xmlns="https://ramms.ch">
+
+  <domain>
+    <project>BA_rockfall</project>
+    <chamber>0</chamber>
+    <gravity>0.0 0.0 -9.81</gravity>
+    <broadphase>0</broadphase>
+    <random-nr>5</random-nr>
+    <location-nr>1000</location-nr>
+    <split mode="pos" name="_i2"/>
+    <split-index>100</split-index>
+    <terrain>
+      <height>
+        <fromFile path="BA_rockfall.xyz"/>
+        <grid_res>1.0000000</grid_res>
+      </height>
+      <epsilon_n>
+        <constant>0.000000</constant>
+      </epsilon_n>
+      <slope>
+        <fromFile path="slope.asc"/>
+      </slope>
+      <mu_min>
+        <constant>0.550000</constant>
+      </mu_min>
+      <mu_max>
+        <constant>2.00000</constant>
+      </mu_max>
+      <beta>
+        <constant>185.000</constant>
+      </beta>
+      <kappa>
+        <constant>3.00000</constant>
+      </kappa>
+      <scar-drag>
+        <fromFile path="scarCd_asc.asc"/>
+      </scar-drag>
+      <scar-ME>
+        <fromFile path="scarME_asc.asc"/>
+      </scar-ME>
+      <scar-density>
+        <fromFile path="scarRho_asc.asc"/>
+      </scar-density>
+      <scar-cohesion>
+        <constant>0.000000</constant>
+      </scar-cohesion>
+      <overall3 beta="185.000" eps="0.000000" g_index="5" g_name="Talus Coarse (Hangschutt grob)" index="5" kappa="3.00000" mu_max="2.00000" mu_min="0.550000" scarCd="2.70000" scarCoh="0.000000" scarME="10000.0" scarRho="1700.00"/>
+      <terrain_shapefile3>
+        <fromFile path="C:\Users\henc\OneDrive - University Of Oregon\Documents\SEAK_Sensor_Project\GIS\talus_ground.shp"/>
+        <values category="Talus Coarse (Hangschutt grob)" color="yellow" index="5" name="Talus Coarse (Hangschutt grob)" scarCd="2.70000" scarCoh="0.000000" scarME="10000.0" scarRho="1700.00" shp_index="-1"/>
+      </terrain_shapefile3>
+      <terrain_shapefile3>
+        <fromFile path="C:\Users\henc\OneDrive - University Of Oregon\Documents\SEAK_Sensor_Project\GIS\veg_talus.shp"/>
+        <values category="Talus Vegetated (Hangschutt bewachsen)" color="orange" index="5" name="Talus Vegetated (Hangschutt bewachsen)" scarCd="2.10000" scarCoh="0.000000" scarME="6000.00" scarRho="1650.00" shp_index="-1"/>
+      </terrain_shapefile3>
+      <terrain_shapefile3>
+        <fromFile path="C:\Users\henc\OneDrive - University Of Oregon\Documents\SEAK_Sensor_Project\GIS\water_ground.shp"/>
+        <values category="River (Fluss) / Swamp (Sumpf)" color="blue" index="0" name="River (Fluss) / Swamp (Sumpf)" scarCd="1000.00" scarCoh="0.000000" scarME="200.000" scarRho="1000.00" shp_index="-1"/>
+      </terrain_shapefile3>
+      <StopRotDrag>
+        <constant>0.000000</constant>
+      </StopRotDrag>
+    </terrain>
+    <rocks>
+      <geometries>
+        <fromFile path="rocks.txt"/>
+      </geometries>
+      <mass-density>2250.00</mass-density>
+      <positions>
+        <fromFile path="positions_i2.txt"/>
+      </positions>
+      <orientations>
+        <fromFile path="orientations.txt"/>
+      </orientations>
+      <linear-velocity>0.000000 0.000000 0.000000</linear-velocity>
+      <angular-velocity>0.000000 0.000000 0.000000</angular-velocity>
+    </rocks>
+    <scenario>
+      <title>BA_rockfall</title>
+      <release_shapefile>
+        <fromFile path="C:\Users\henc\OneDrive - University Of Oregon\Documents\SEAK_Sensor_Project\GIS\rockfall_source_60_o20.shp"/>
+        <values factor="1000.00" seedX="8785" seedY="9664" shp_index="-1" type="polygon"/>
+      </release_shapefile>
+      <rock-folder>C:\Users\henc\Documents\SEAK_Sensor_Project\RAMMS\BA_rockfall\rocks\</rock-folder>
+      <zoffset>
+        <type>Automatic</type>
+      </zoffset>
+    </scenario>
+  </domain>
+
+  <task>
+    <dtmax>0.00200000</dtmax>
+    <dtdump>0.0200000</dtdump>
+    <stop>
+      <min-kinetic-energy-vel>0.100000</min-kinetic-energy-vel>
+    </stop>
+    <solver method="classic">
+      <alpha>1.00000</alpha>
+      <rtol>9.9999997e-006</rtol>
+      <atol>9.9999999e-009</atol>
+      <imax>1000</imax>
+    </solver>
+  </task>
+
+</rockfall>
