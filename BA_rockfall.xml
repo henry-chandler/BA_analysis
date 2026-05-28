@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<rockfall version="2.0.9" xmlns="https://ramms.ch">
+
+  <domain>
+    <project>BA_rockfall</project>
+    <chamber>0</chamber>
+    <gravity>0.0 0.0 -9.81</gravity>
+    <broadphase>0</broadphase>
+    <reduced2>1</reduced2>
+    <random-nr>1</random-nr>
+    <location-nr>0</location-nr>
+    <split mode="pos" name="_i1"/>
+    <split-index>0</split-index>
+    <terrain>
+      <height>
+        <fromFile path="BA_rockfall.xyz"/>
+        <grid_res>1.0000000</grid_res>
+      </height>
+      <epsilon_n>
+        <constant>0.000000</constant>
+      </epsilon_n>
+      <slope>
+        <constant>0.000000</constant>
+      </slope>
+      <mu_min>
+        <constant>0.550000</constant>
+      </mu_min>
+      <mu_max>
+        <constant>2.00000</constant>
+      </mu_max>
+      <beta>
+        <constant>185.000</constant>
+      </beta>
+      <kappa>
+        <constant>3.00000</constant>
+      </kappa>
+      <scar-drag>
+        <constant>1.55000</constant>
+      </scar-drag>
+      <scar-ME>
+        <constant>3000.00</constant>
+      </scar-ME>
+      <scar-density>
+        <constant>1400.00</constant>
+      </scar-density>
+      <scar-cohesion>
+        <constant>0.000000</constant>
+      </scar-cohesion>
+      <overall3 beta="185.000" eps="0.000000" g_index="1" g_name="" index="5" kappa="3.00000" mu_max="2.00000" mu_min="0.550000" scarCd="1.55000" scarCoh="0.000000" scarME="3000.00" scarRho="1400.00"/>
+      <StopRotDrag>
+        <constant>10.0000</constant>
+      </StopRotDrag>
+    </terrain>
+    <rocks>
+      <geometries>
+        <constant>0.000000</constant>
+      </geometries>
+      <mass-density>2700.00</mass-density>
+      <positions>
+        <constant>0.000000</constant>
+      </positions>
+      <orientations>
+        <constant>0.000000</constant>
+      </orientations>
+      <linear-velocity>0.000000 0.000000 0.000000</linear-velocity>
+      <angular-velocity>0.000000 0.000000 0.000000</angular-velocity>
+    </rocks>
+    <scenario>
+      <title>BA_rockfall</title>
+      <zoffset>
+        <type>Automatic</type>
+      </zoffset>
+    </scenario>
+  </domain>
+
+  <task>
+    <dtmax>0.00200000</dtmax>
+    <dtdump>0.0200000</dtdump>
+    <stop>
+      <min-kinetic-energy-vel>0.100000</min-kinetic-energy-vel>
+    </stop>
+    <solver method="classic">
+      <alpha>1.00000</alpha>
+      <rtol>9.9999997e-006</rtol>
+      <atol>9.9999999e-009</atol>
+      <imax>1000</imax>
+    </solver>
+  </task>
+
+</rockfall>
