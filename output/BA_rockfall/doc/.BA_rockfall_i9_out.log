@@ -1,0 +1,80 @@
+RAMMS::Rockfall v2.0
+  Copyright (c) 2026 RAMMS AG
+  build date: January 2026
+
+reading input file... done
+parsing input file... done
+
+setup scenario...
+  construct domain...
+    gravity = {0, 0, -9.81}
+    chamberID = 0
+    slf = 0
+    prob = 0
+    random-nr = 5
+    location-nr = 1000
+    split-mode = pos
+    add-name = _i9
+    split-index = 800
+    construct terrain...
+      height values...
+        dimensions       = 2356 x 2851
+        cell dimensions  = 1 x 1
+        read samples... done
+        origin           = {436475, 6.77699e+06, 0}
+      done(height)
+      StopRotDrag...              done(StopRotDrag)
+      epsilon_n...                done(epsilon_n)
+      slope...                    done(slope)
+      using slippage contact model
+      mu_min...                   done(mu_min)
+      mu_max...                   done(mu_max)
+      beta...                     done(beta)
+      kappa...                    done(kappa)
+      scar-density...             done(scar-density)
+      scar-drag...                done(scar-drag)
+      scar-ME...                  done(scar-ME)
+      scar-cohesion...            done(scar-cohesion)
+    done(terrain)
+    construct rocks...
+      construct geometries...
+        loading "P25_L1.08_WD.729_De2250(Equant_2.0).pts"...done
+        volume = 0.758603
+        loading "P50_L1.79_WD1.51_De2250(Equant_2.0).pts"...done
+        volume = 0.760881
+        loading "P75_L3.58_WD2.09_De2250(Real_Long).pts"...done
+        volume = 0.698156
+        loading "P90_L5.91_WD3.77_De2250(Long_2.0).pts"...done
+        volume = 0.775453
+      done(geometries)
+      mass density       = 2250
+      initial conditions...
+      linear-velocity  = {0, 0, 0}
+      angular-velocity = {0, 0, 0}
+    done(rocks)
+  done(domain)
+  configure integrator...
+    dtmax  = 0.002
+    dtdump = 0.02
+    configure solver...
+      method          = "Classic"
+      alpha           = 1
+      atol            = 1e-08
+      rtol            = 1e-05
+      erp             = 0
+      imax            = 1000
+      imax-coulomb    = 20
+      imax-rolling    = 10
+      imax-normal     = 1000
+      imax-tangential = 10000
+    done(solver)
+  done(integrator)
+done
+
+running scenario (#trajectories: 2000) ...
+[0%                                     |50%                               100%]
+[..............................................................................]
+cpu timing data:
+  - setup: 1.015541s 
+  -   run: 458.250566s 
+
